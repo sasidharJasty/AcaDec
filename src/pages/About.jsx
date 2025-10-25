@@ -1,4 +1,5 @@
 import { FiEdit3, FiTrendingUp, FiBook, FiPieChart, FiMusic, FiGlobe, FiMic, FiFileText, FiPenTool, FiHeart } from "react-icons/fi";
+import { MdOutlineScience } from 'react-icons/md';
 import React from "react";
 import { motion } from "framer-motion";
 const About = () => {
@@ -8,7 +9,7 @@ const About = () => {
     { name: 'Literature', icon: <FiBook size={32} /> },
     { name: 'Mathematics', icon: <FiPieChart size={32} /> },
     { name: 'Music', icon: <FiMusic size={32} /> },
-    { name: 'Science', icon: <FiGlobe size={32} /> },
+    { name: 'Science', icon: <MdOutlineScience size={32} /> },
     { name: 'Social Science', icon: <FiGlobe size={32} /> },
     { name: 'Speech', icon: <FiMic size={32} /> },
     { name: 'Interview', icon: <FiFileText size={32} /> },

@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { motion } from "framer-motion";
 import { FiEdit3, FiBook, FiTrendingUp, FiMusic, FiPieChart, FiGlobe, FiMic, FiFileText, FiPenTool, FiHeart } from 'react-icons/fi';
+import { MdOutlineScience } from 'react-icons/md';
 import React from 'react';
 const Home = () => {
   const subjects = [
@@ -9,7 +10,7 @@ const Home = () => {
   { name: 'Literature', icon: <FiBook size={32} /> },
   { name: 'Mathematics', icon: <FiPieChart size={32} /> },
   { name: 'Music', icon: <FiMusic size={32} /> },
-  { name: 'Science', icon: <FiGlobe size={32} /> },
+  { name: 'Science', icon: <MdOutlineScience size={32} /> },
   { name: 'Social Science', icon: <FiGlobe size={32} /> },
   { name: 'Speech', icon: <FiMic size={32} /> },
   { name: 'Interview', icon: <FiFileText size={32} /> },
@@ -78,7 +79,7 @@ const Home = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.6, duration: 0.8 }}
-          className="text-lg sm:text-xl text-gray-700 dark:text-gray-300 mt-6 mb-8 leading-relaxed max-w-2xl mx-auto"
+          className="text-lg sm:text-xl text-gray-700 dark:text-gray-300 mt-4 mb-4 leading-relaxed max-w-2xl mx-auto"
         >
           Dedicated students pursuing excellence across ten academic disciplines through collaboration and intellectual growth.
         </motion.p>
@@ -88,11 +89,11 @@ const Home = () => {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.8, duration: 0.8 }}
-          className="flex flex-col sm:flex-row gap-4 justify-center"
+          className="flex flex-col sm:flex-row gap-4 justify-center mb-4"
         >
           <Link
             to="/team"
-            className="px-8 py-3 rounded-xl text-lg font-medium backdrop-blur-md bg-black/80 text-white hover:bg-black/90 dark:bg-white/80 dark:text-black dark:hover:bg-white transition"
+            className="px-8 py-3 rounded-xl text-lg font-medium backdrop-blur-md bg-black/80 text-white hover:bg-black/90 dark:bg-white/80 dark:text-black dark:hover:bg-blue-600 dark:hover:text-white transition"
           >
             Meet Our Team
           </Link>
@@ -152,7 +153,7 @@ const Home = () => {
         viewport={{ once: true, margin: "-100px" }}
         className="text-3xl sm:text-4xl font-bold text-black dark:text-white mb-6"
       >
-        Ten Subjects. One Vision.
+        <span class="text-blue-500">Ten</span> Subjects. <span class="text-blue-500">One</span> Vision.
       </motion.h2>
       <motion.p
         initial={{ opacity: 0, y: 30 }}
